@@ -1,17 +1,3 @@
-name: Build iOS IPA - Danh Gia Dich Te
-
-on:
-workflow_dispatch:
-push:
-branches:
-- main
-- master
-
-jobs:
-build_dich_te_ipa:
-name: Dong goi DanhGiaDichTe_CP.ipa tren macOS
-runs-on: macos-latest
-
 steps:
   - name: Tai ma nguon tu GitHub
     uses: actions/checkout@v4
